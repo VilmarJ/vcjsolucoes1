@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Especialista em Automação & Integração de Sistemas e Dados. | Python & SQL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#3776ab',
+                        'brand-yellow': '#ffd343',
+                        'tech-dark': '#08090d',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-bg {
+            background: linear-gradient(135deg, #08090d 0%, #11141d 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(90deg, #ffd343, #3776ab);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .float { animation: float 6s ease-in-out infinite; }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="gradient-bg text-gray-200 font-sans overflow-x-hidden">
+
+    <div class="fixed top-0 right-0 w-[600px] h-[600px] bg-brand-blue/10 rounded-full filter blur-[120px] pointer-events-none"></div>
+    <div class="fixed bottom-0 left-0 w-[600px] h-[600px] bg-brand-yellow/5 rounded-full filter blur-[120px] pointer-events-none"></div>
+
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
+            <div class="text-xl font-black tracking-tighter flex items-center gap-2">
+                <span class="text-brand-blue">VCJ</span><span class="text-brand-yellow font-light">SOLUÇÕES</span>
+            </div>
+            <a href="https://wa.me/47988887562" class="bg-white text-black px-5 py-2 rounded-full text-sm font-bold hover:bg-brand-yellow transition">
+                Fale com o Dev
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative pt-48 pb-24 px-8 max-w-7xl mx-auto text-center">
+        <h1 class="text-5xl md:text-8xl font-black mb-8 tracking-tighter leading-[0.9]">
+            Conecte qualquer <br><span class="hero-gradient">Sistema ou Dado.</span>
+        </h1>
+        <p class="text-gray-400 text-xl md:text-2xl max-w-3xl mx-auto mb-12 font-light">
+            Desenvolvo integrações robustas e serviços inteligentes que fazem seus softwares conversarem, eliminando 100% do trabalho manual repetitivo. 
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="https://wa.me/47988887562" class="bg-brand-blue text-white px-10 py-4 rounded-xl font-bold text-lg hover:scale-105 transition">
+                Quero uma Integração Customizada
+            </a>
+        </div>
+    </header>
+
+    <section class="py-20 px-8 max-w-7xl mx-auto">
+        <div class="glass p-12 rounded-[3rem] text-center border-white/10 relative overflow-hidden">
+            <div class="grid md:grid-cols-3 gap-12 items-center relative z-10">
+                <div class="space-y-4">
+                    <div class="text-brand-blue text-xs font-mono uppercase tracking-widest">Origens de Dados</div>
+                    <div class="flex flex-wrap justify-center gap-3 opacity-60">
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">ERP's</span>
+			<span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">API's</span>
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">XML/JSON</span>
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">Banco de Dados</span>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 bg-brand-yellow rounded-full flex items-center justify-center text-black shadow-[0_0_50px_rgba(255,211,67,0.3)] float">
+                        <i class="fas fa-microchip text-3xl"></i>
+                    </div>
+                    <div class="h-px w-full bg-gradient-to-r from-transparent via-brand-yellow to-transparent mt-8"></div>
+                    <p class="mt-4 font-mono text-sm text-brand-yellow italic">Custom Data Architecture & Automation Logic</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="text-brand-blue text-xs font-mono uppercase tracking-widest">Destinos da informação</div>
+                    <div class="flex flex-wrap justify-center gap-3 opacity-60">
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">E-commerces</span>
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">CRMs</span>
+                        <span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">Power BIs</span>
+			<span class="px-3 py-1 bg-white/5 rounded-md border border-white/10">E mais!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-8 max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+        <div>
+            <h2 class="text-4xl font-bold mb-8">O que eu posso <span class="text-brand-blue">construir</span> para você?</h2>
+            <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                Minha especialidade é criar soluções que não dependem de intervenção humana. Se o seu processo envolve copiar dados de um lugar e colar em outro, eu posso automatizá-lo.
+            </p>
+            <ul class="space-y-6">
+                <li class="flex gap-4">
+                    <div class="text-brand-yellow mt-1"><i class="fas fa-check-double"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white">Sincronização Bidirecional</h4>
+                        <p class="text-gray-500 text-sm">Mantenha estoque, preços e pedidos atualizados entre ERPs e canais de venda 24h por dia.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="text-brand-yellow mt-1"><i class="fas fa-check-double"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white">Processamento de Documentos Massivos</h4>
+                        <p class="text-gray-500 text-sm">Leitura de XMLs, CSVs ou planilhas gigantes com injeção automática em bancos SQL ou APIs.</p>
+                    </div>
+                </li>
+                <li class="flex gap-4">
+                    <div class="text-brand-yellow mt-1"><i class="fas fa-check-double"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white">Serviços de Background (Windows/Linux)</h4>
+                        <p class="text-gray-500 text-sm">Robôs que rodam de forma invisível no servidor, monitorando eventos e disparando ações imediatas.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="grid grid-cols-1 gap-6">
+            <div class="glass p-8 rounded-3xl border-l-4 border-brand-blue">
+                <h3 class="text-xl font-bold mb-4">Caso de Sucesso: Ecossistema ERP</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                    Integração cruzada entre <b>Tiny ERP</b> e <b>Magazord</b>, automatizando desde a leitura de XMLs de NFe até o cadastro completo de produtos no E-commerce, com auditoria de estoque em tempo real via serviço de background.
+                </p>
+                <div class="flex gap-4 opacity-50 text-xs font-mono">
+                    <span>#APIs</span> <span>#XML_Parser</span> <span>#SQL_Storage</span>
+                </div>
+            </div>
+            <div class="glass p-8 rounded-3xl border-l-4 border-brand-yellow">
+                <h3 class="text-xl font-bold mb-4">Qualquer outro desafio</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Você tem um sistema legado? Precisa conectar uma planilha de 50k linhas a um banco SQL? Precisa que sua API de pagamentos avise seu sistema de estoque? Precisa enviar os produtos do seu ERP para o seu E-commerce ? Precisa automatizar a troca de informação entre um sistema e outro?
+                </p>
+                <p class="text-brand-yellow font-bold italic">Se tem API, Banco de Dados, ou qualquer outra forma de extrair, manipular e controlar dados, eu faço.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="py-12 bg-white/5 border-y border-white/5 text-center overflow-hidden">
+        <div class="flex justify-center gap-12 text-gray-500 font-mono text-sm tracking-widest uppercase">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>SQL Server</span>
+            <span>PostgreSQL</span>
+            <span>Rest API</span>
+            <span>Windows Service</span>
+	    <span>Automações</span>
+	    <span>Integrações</span>
+        </div>
+    </div>
+
+    <section class="py-32 px-8 text-center relative">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-6xl font-black mb-8">Pronto para a <br>Automação Total?</h2>
+            <p class="text-gray-400 text-lg mb-12">Não importa a ferramenta que você usa hoje. Eu desenvolvo a tecnologia para fazer tudo funcionar de forma integrada.</p>
+            <a href="https://wa.me/47988887262" class="inline-block bg-white text-black px-12 py-5 rounded-2xl font-black text-xl hover:bg-brand-yellow transition transform hover:scale-105 shadow-[0_20px_50px_rgba(255,255,255,0.1)]">
+                Falar com o Dev agora
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center text-gray-600 text-xs tracking-widest uppercase">
+        &copy; 2026 | VCJ Soluções
+    </footer>
+
+</body>
+</html>
